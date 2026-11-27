@@ -1,0 +1,18 @@
+{
+  "job-count": 1,
+  "jobs": [
+    {
+      "id": 2091179,
+      "url": "https://remotive.com/remote-jobs/devops/example-2091179",
+      "title": "Infrastructure Engineer",
+      "company_name": "Example Remote Co",
+      "category": "DevOps / Sysadmin",
+      "tags": ["linux", "ansible"],
+      "job_type": "contract",
+      "publication_date": "2026-11-24T10:00:00",
+      "candidate_required_location": "Europe",
+      "salary": "$50/hour",
+      "description": "<p>Synthetic posting (test fixture).</p>"
+    }
+  ]
+}

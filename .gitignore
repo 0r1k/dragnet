@@ -1,0 +1,31 @@
+# Build output
+/target/
+
+# Rust tooling leftovers
+**/*.rs.bk
+*.pdb
+/perf.data*
+/flamegraph.svg
+/profile.json
+
+# Local overrides and secrets
+.env
+.env.*
+*.local
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.zed/
+.helix/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ad-hoc dumps (dragnet --dump md > jobs.md)
+/jobs.md
+/jobs.json

@@ -1,0 +1,27 @@
+[
+  {"last_updated": 1795707628, "legal": "Synthetic Remote OK response (test fixture). The first element is always a notice."},
+  {
+    "id": "1000001",
+    "position": "Part-time Linux Engineer",
+    "company": "Example Ops",
+    "location": "Europe",
+    "date": "2026-11-26T15:40:28+00:00",
+    "tags": ["linux", "sysadmin"],
+    "salary_min": "60000",
+    "salary_max": 90000,
+    "description": "<p>About 20 hours per week.</p>",
+    "url": "https://remoteok.com/remote-jobs/1000001"
+  },
+  {
+    "id": 1000002,
+    "position": "Sales Manager",
+    "company": "Example Sales",
+    "location": "Worldwide",
+    "date": "2026-11-25T08:00:00+00:00",
+    "tags": ["sales"],
+    "salary_min": 0,
+    "salary_max": 0,
+    "description": "Sell things.",
+    "url": "https://remoteok.com/remote-jobs/1000002"
+  }
+]

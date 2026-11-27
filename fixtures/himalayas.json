@@ -1,0 +1,30 @@
+{
+  "comments": "Synthetic Himalayas search response (test fixture)",
+  "totalCount": 2,
+  "jobs": [
+    {
+      "title": "Linux System Administrator",
+      "companyName": "Example Cloud",
+      "employmentType": "Part Time",
+      "minSalary": 40000,
+      "maxSalary": 60000,
+      "currency": "EUR",
+      "salaryPeriod": "annual",
+      "locationRestrictions": ["Romania", "Poland"],
+      "categories": ["System-Administrator", "DevOps-Engineer"],
+      "description": "<p>Run our <b>Proxmox</b> clusters.</p>",
+      "pubDate": 1795112013,
+      "applicationLink": "https://himalayas.app/companies/example-cloud/jobs/linux-sysadmin?utm_source=api",
+      "guid": "https://himalayas.app/companies/example-cloud/jobs/linux-sysadmin?utm_source=api"
+    },
+    {
+      "title": "SRE (contract)",
+      "companyName": "Example Fintech",
+      "employmentType": "Contractor",
+      "locationRestrictions": ["Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Czechia", "Denmark"],
+      "description": "Terraform",
+      "pubDate": "1795112100",
+      "guid": "https://himalayas.app/companies/example-fintech/jobs/sre"
+    }
+  ]
+}

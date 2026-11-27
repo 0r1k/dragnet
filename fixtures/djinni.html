@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head><title>Synthetic Djinni search page (test fixture)</title></head>
+<body>
+<ul class="list-jobs"><li>rendered cards are ignored by the parser</li></ul>
+<script type="application/ld+json">
+{"@context": "https://schema.org/", "@type": "BreadcrumbList", "itemListElement": []}
+</script>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "identifier": "100001",
+    "title": "Linux Administrator",
+    "url": "https://djinni.co/jobs/100001-linux-administrator/",
+    "datePosted": "2026-11-13T09:38:21.750359",
+    "employmentType": "PART_TIME",
+    "jobLocationType": "TELECOMMUTE",
+    "category": "Sysadmin",
+    "hiringOrganization": {"@type": "Organization", "name": "Example Hosting"},
+    "applicantLocationRequirements": {"@type": "AdministrativeArea", "address": {"@type": "PostalAddress", "addressCountry": null, "addressRegion": "Europe"}},
+    "baseSalary": {"@type": "MonetaryAmount", "currency": "USD", "value": {"@type": "QuantitativeValue", "minValue": 1500, "maxValue": 2000, "unitText": "MONTH"}},
+    "description": "Requirements:\nDebian, Proxmox, Ansible\nZabbix &amp; Grafana"
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "identifier": "100002",
+    "title": "DevOps Engineer",
+    "url": "https://djinni.co/jobs/100002-devops-engineer/",
+    "datePosted": "2026-11-20T10:00:00",
+    "employmentType": "FULL_TIME",
+    "hiringOrganization": {"@type": "Organization", "name": "Example Product"},
+    "applicantLocationRequirements": [
+      {"@type": "Country", "name": "UA"},
+      {"@type": "Country", "name": "PL"}
+    ],
+    "description": "<p>Terraform and GitLab CI.</p>"
+  }
+]
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Synthetic DOU feed (test fixture)</title>
+<link>https://jobs.dou.ua/vacancies/</link>
+<description/>
+<item>
+<title>System Administrator в Example Hosting, $1500–2500, Київ, віддалено</title>
+<link>https://jobs.dou.ua/companies/example/vacancies/380001/?utm_source=jobsrss</link>
+<description>&lt;p&gt;Part-time, 20 hours a week.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Proxmox&lt;/li&gt;&lt;li&gt;Ansible&lt;/li&gt;&lt;/ul&gt;</description>
+<pubDate>Fri, 27 Nov 2026 19:04:00 +0200</pubDate>
+<guid>https://jobs.dou.ua/companies/example/vacancies/380001/?utm_source=jobsrss</guid>
+</item>
+<item>
+<title>DevOps Engineer в Example Bank, Львів</title>
+<link>https://jobs.dou.ua/companies/example-bank/vacancies/380002/?utm_source=jobsrss</link>
+<description>&lt;p&gt;Full-time in the office.&lt;/p&gt;</description>
+<pubDate>Thu, 26 Nov 2026 10:00:00 +0200</pubDate>
+</item>
+</channel></rss>
